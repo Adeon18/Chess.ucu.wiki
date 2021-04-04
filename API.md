@@ -24,7 +24,7 @@ pprint(result.content)
 ```
 
 ```
-(b'{"fen":"rnbqkbnr/ppp1pppp/8/3pP3/8/8/PPPP1PPP/RNBQKBNR b KQkq - 0 2","knodes'                                                                                                                                            
- b'":13409097,"depth":49,"pvs":[{"moves":"c8f5 d2d4 e7e6 c2c3 c7c5 f1b5 b8d7 g1'                                                                                                                                            
+(b'{"fen":"rnbqkbnr/ppp1pppp/8/3pP3/8/8/PPPP1PPP/RNBQKBNR b KQkq - 0 2","knodes'
+ b'":13409097,"depth":49,"pvs":[{"moves":"c8f5 d2d4 e7e6 c2c3 c7c5 f1b5 b8d7 g1'
  b'e2 a7a6 b5d3","cp":-29}]}')
 ```
