@@ -1,9 +1,9 @@
 ===Основний формат, що буде використовуватись-це json.===
-Формат json:
-Програма буде отримувати дані у текстовому форматі за допомогою lichess API.
-Короткий перелік усіх ключів-значень даного json файлу:
-Головний ключ:prefs
-Другорядні ключі, значення prefs:
-dark,transp,bgImg,is3d,theme,pieceSet,theme3d,pieceSet3d,soundSet,blindfold,autoQueen,autoThreefold,takeback,moretime,clockTenths,clockBar,clockSound,premove,animation,captured,follow,highlight,destination,cords,replay,challenge,message,coordColor,submitMove,confirmResign,insightShare,keyboardMove,,zen,moveEvent,rookCastle
-Ми вибрали саме цей формат для ефективної та зручної репрезентації ігрового поля(про реалізацію якого ви можете прочитати в інших розділах)
-!Зауваження! Не всі ключі можливо будуть використовуватись, зверху показаний ідеальний варіант для повного, зручного та ефективного представлення ігрового поля.                   
+*Формат json:
+*Програма буде отримувати дані у текстовому форматі за допомогою lichess API.
+*Короткий перелік усіх ключів-значень даного json файлу:
+*Головний ключ:prefs
+*Другорядні ключі, значення prefs:
+*dark,transp,bgImg,is3d,theme,pieceSet,theme3d,pieceSet3d,soundSet,blindfold,autoQueen,autoThreefold,takeback,moretime,clockTenths,clockBar,clockSound,prem*ove,animation,captured,follow,highlight,destination,cords,replay,challenge,message,coordColor,submitMove,confirmResign,insightShare,keyboardMove,,zen,move*Event,rookCastle
+*Ми вибрали саме цей формат для ефективної та зручної репрезентації ігрового поля(про реалізацію якого ви можете прочитати в інших розділах)
+*!Зауваження! Не всі ключі можливо будуть використовуватись, зверху показаний ідеальний варіант для повного, зручного та ефективного представлення ігрового *поля.                   
