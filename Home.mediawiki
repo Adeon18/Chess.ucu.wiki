@@ -1,2 +1,2 @@
 == Welcome to the Chess.ucu wiki! ==
-==== You can find four pages with wider information about our project ====
+==== Take a look at the page catalogue on the right for more detailed information about our project ====
